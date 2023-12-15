@@ -18,6 +18,8 @@ Our primary objective is to develop a robust and feature-rich lab session monito
 Here is a breakdown of team members for each team:
 
 ### Project Manager
+| Name               | Role            |
+| ------------------ | --------------- |
 | MIS AB V P         | Project Manager |
 
 ### Networking Team
