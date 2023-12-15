@@ -1,7 +1,7 @@
 # Welcome to the MessengerApp Wiki!
 
 ## Introduction
-MessengerApp is a dynamic lab session monitoring application designed to facilitate seamless interaction, collaboration, and content sharing between instructors and students through chat messages and file exchanges. This project is a vital component of IIT Palakkad's CS5617 (Software Engineering) course for the year 2023, aiming to provide an innovative platform for effective teaching and learning experiences.
+MessengerApp is a dynamic lab session monitoring application designed to facilitate seamless interaction, collaboration, and content sharing between instructors and students through chat messages and file exchanges. This project is a vital component of IIT Palakkad's CS5617 (Software Engineering) course for the year 2023, aiming to provide an innovative platform for effective teaching and learning experiences, under the guidance of Professor [Ramaswamy Krishnan Chittur](https://www.linkedin.com/in/ramaswamy-krishnan-chittur-b58007b8).
 
 ## Project Goals
 Our primary objective is to develop a robust and feature-rich lab session monitoring application. The application will empower users with the ability to engage in real-time interactions, collaborative discussions, and content sharing. Key features include a digital whiteboard, screensharing options, and a user-friendly dashboard. The project is organized into distinct teams, each focusing on specific modules essential to achieving the overall goal.
@@ -16,6 +16,9 @@ Our primary objective is to develop a robust and feature-rich lab session monito
 
 ## Team Members
 Here is a breakdown of team members for each team:
+
+### Project Manager
+| MIS AB V P         | Project Manager |
 
 ### Networking Team
 | Name               | Role            |
@@ -92,8 +95,7 @@ In our development approach, we adopt a hybrid Software Development Life Cycle (
 
 ### 5. Deployment
    - Prepare for deployment by ensuring all features are stable.
-   - Roll out the application to users, starting with a controlled release.
-   - Monitor performance and user feedback post-deployment.
+   - Roll out the application as MSIX file to users.
 
 
 
