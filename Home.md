@@ -1,5 +1,3 @@
-Certainly! Below is the updated content, including the team members table:
-
 # Welcome to the MessengerApp Wiki!
 
 ## Introduction
